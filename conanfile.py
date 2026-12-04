@@ -28,6 +28,7 @@ class RoR(ConanFile):
         self.requires("socketw/3.11.0@anotherfoxguy/stable")
 
         self.requires("jasper/4.2.4", override=True)
+        self.requires("libalsa/1.2.16.1", override=True) # Linux, openal-soft pins 1.2.10 and sdl wants the newest 1.2.x
         self.requires("libpng/1.6.58", override=True)
         self.requires("libwebp/1.6.0", override=True)
         self.requires("zlib/1.3.2", override=True)
